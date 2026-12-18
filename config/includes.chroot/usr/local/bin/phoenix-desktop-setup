@@ -1,0 +1,15 @@
+#!/bin/sh
+# Apply classic desktop settings to the actual monitor paths XFCE creates.
+sleep 3
+xfconf-query -c xfce4-desktop -lv 2>/dev/null | awk '{print $1}' | grep '^/backdrop/' | while IFS= read -r property; do
+  case "$property" in
+    */last-image|*/image-path) xfconf-query -c xfce4-desktop -p "$property" -s '' 2>/dev/null || true ;;
+    */image-style) xfconf-query -c xfce4-desktop -p "$property" -s 0 2>/dev/null || true ;;
+    */color-style) xfconf-query -c xfce4-desktop -p "$property" -s 0 2>/dev/null || true ;;
+  esac
+done
+# XFCE also accepts a per-monitor solid-color override.
+xfconf-query -c xfce4-desktop -p /backdrop/screen0/monitor0/workspace0/image-style -n -t int -s 0 2>/dev/null || true
+xfconf-query -c xfce4-desktop -p /backdrop/screen0/monitor0/workspace0/color-style -n -t int -s 0 2>/dev/null || true
+# Solid teal fallback, independent of desktop wallpaper.
+xsetroot -solid '#008080' 2>/dev/null || true
