@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=PHOENIX Classic Desktop
+Comment=Configure classic desktop appearance
+Exec=sh /usr/local/bin/phoenix-desktop-setup
+OnlyShowIn=XFCE;
+NoDisplay=true
+X-GNOME-Autostart-enabled=true
