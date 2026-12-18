@@ -6,12 +6,13 @@
         <property name="workspace0" type="empty">
           <property name="color-style" type="int" value="0"/>
           <property name="rgba1" type="array">
-            <value type="double" value="0.0"/>
-            <value type="double" value="0.5019607843"/>
-            <value type="double" value="0.5019607843"/>
-            <value type="double" value="1.0"/>
+            <value type="double" value="0"/>
+            <value type="double" value="0.5019607843137255"/>
+            <value type="double" value="0.5019607843137255"/>
+            <value type="double" value="1"/>
           </property>
           <property name="image-style" type="int" value="0"/>
+          <property name="last-image" type="string" value=""/>
         </property>
       </property>
     </property>
