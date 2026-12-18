@@ -17,12 +17,15 @@ jobs:
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
-      - name: Install live-build tools
+      - name: Build with Debian 13 live-build (not Ubuntu live-build)
         run: |
-          sudo apt-get update
-          sudo apt-get install -y live-build debootstrap xorriso squashfs-tools
-      - name: Build Debian 13 XFCE live ISO
-        run: bash build.sh
+          docker run --rm --privileged \
+            -v "$PWD:/workspace" -w /workspace \
+            debian:trixie bash -euxc '
+              apt-get update
+              DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends live-build debootstrap debian-archive-keyring xorriso squashfs-tools ca-certificates
+              bash build.sh
+            '
       - name: Verify ISO exists
         run: |
           set -euo pipefail
