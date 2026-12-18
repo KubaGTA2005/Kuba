@@ -1,0 +1,37 @@
+name: Build PHOENIX Linux Desktop ISO
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'build.sh'
+      - 'config/**'
+      - '.github/workflows/build.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  build-iso:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install live-build tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y live-build debootstrap xorriso squashfs-tools
+      - name: Build Debian 13 XFCE live ISO
+        run: bash build.sh
+      - name: Verify ISO exists
+        run: |
+          set -euo pipefail
+          ls -lh output/
+          find output -maxdepth 1 -name '*.iso' -size +100M | grep -q .
+      - name: Upload ISO
+        uses: actions/upload-artifact@v4
+        with:
+          name: PHOENIX-Linux-Desktop-0.1-alpha
+          path: output/*.iso
+          if-no-files-found: error
+          retention-days: 7
