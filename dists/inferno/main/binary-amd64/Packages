@@ -1,15 +1,15 @@
 Package: phoenix-desktop
-Version: 0.7.1
+Version: 0.8.1
 Architecture: all
 Maintainer: Kuba
-Depends: python3, python3-pyqt6, python3-psutil, python3-gi, gir1.2-glib-2.0, openbox, wmctrl, thunar, x11-xserver-utils, xterm, pkexec, lxqt-policykit, papirus-icon-theme, feh
+Depends: python3, python3-pyqt6, python3-psutil, python3-gi, gir1.2-glib-2.0, openbox, wmctrl, thunar, x11-xserver-utils, xterm, pkexec, lxqt-policykit, papirus-icon-theme, feh, xdotool, pulseaudio-utils, pipewire-audio, wireplumber, network-manager
 Priority: optional
 Section: x11
-Filename: pool/main/p/phoenix-desktop/phoenix-desktop_0.7.1_all.deb
-Size: 106004
-SHA256: a8f94a7c54e9301ec858258ccb14e46f52b3576c9c5c88eaea25302c25084cde
-SHA1: 338c77ecbf7995bbad36cd44d822516416ab1e1c
-MD5sum: a3f909435fd0ace00cb04b8460bb9f57
+Filename: pool/main/p/phoenix-desktop/phoenix-desktop_0.8.1_all.deb
+Size: 107284
+SHA256: 4d4ae96c7f52848301ec120ea7bc33dadedd3fc44a3b37d0d3e07d90060dee36
+SHA1: f77dd7f5475151ff9859c4b259ec4c4761ef3765
+MD5sum: 83dc407c0deb2316f6f9531d1fd66d69
 Description: PHOENIX Desktop Environment
  Custom desktop shell and system applications.
 

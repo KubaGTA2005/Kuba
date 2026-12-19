@@ -1,19 +1,19 @@
 Origin: PHOENIX
 Label: PHOENIX Desktop
 Codename: inferno
-Date: Sat, 19 Dec 2026 21:26:20 UTC
+Date: Sat, 19 Dec 2026 21:44:53 UTC
 Architectures: amd64
 Components: main
 Description: PHOENIX Desktop Repository
 MD5Sum:
- d931878ebe7e9f68fc02c0fdc4a562d7 615 main/binary-amd64/Packages
- 1ade4dae48754c57878c7b16d1f64fa1 444 main/binary-amd64/Packages.gz
+ 655919b838a68710b8ad1e0814e1ac39 688 main/binary-amd64/Packages
+ 557256e6215dea1422df724f984f633e 485 main/binary-amd64/Packages.gz
  494dc77e2c530c1a1fb06141cbb15492 115 main/binary-amd64/Release
 SHA1:
- 67d0eb2b4d6df5916a719d7df01fd541a842c0c8 615 main/binary-amd64/Packages
- 0830bb8fc03cb17d38a78ff13b53c82cd057d818 444 main/binary-amd64/Packages.gz
+ 41fff4a78bfede2bb5e40586edf873bbe165343b 688 main/binary-amd64/Packages
+ 81a2edf3ff5c79182d5ad974345af1c309e91ac4 485 main/binary-amd64/Packages.gz
  baaa2fcd6a58c9d86ada4de5ca0e37aaf5b56da0 115 main/binary-amd64/Release
 SHA256:
- 7e79efdd783f536819d4441c093604977da09236eb6af29b9acc8172cb0d80d8 615 main/binary-amd64/Packages
- 5d3d594dcb7604cdb1f1f5c6fcef0af4108490df9e0ca5cce09d747c0c674b0a 444 main/binary-amd64/Packages.gz
+ 1fa0b1f32537f5141c9cd75115f4e0c285e0ed93d902e2f0ff31017de78f32d8 688 main/binary-amd64/Packages
+ 944c7cc0af4803950f087fab3316607303542b62feb0726ec3a8d7316bc8629e 485 main/binary-amd64/Packages.gz
  5ac8cc8eea96a3c70caeed1ec0db36ad9bca6a75b65932cd9eb8bcccfbfb68f1 115 main/binary-amd64/Release

@@ -4,33 +4,33 @@ Hash: SHA512
 Origin: PHOENIX
 Label: PHOENIX Desktop
 Codename: inferno
-Date: Sat, 19 Dec 2026 21:26:20 UTC
+Date: Sat, 19 Dec 2026 21:44:53 UTC
 Architectures: amd64
 Components: main
 Description: PHOENIX Desktop Repository
 MD5Sum:
- d931878ebe7e9f68fc02c0fdc4a562d7 615 main/binary-amd64/Packages
- 1ade4dae48754c57878c7b16d1f64fa1 444 main/binary-amd64/Packages.gz
+ 655919b838a68710b8ad1e0814e1ac39 688 main/binary-amd64/Packages
+ 557256e6215dea1422df724f984f633e 485 main/binary-amd64/Packages.gz
  494dc77e2c530c1a1fb06141cbb15492 115 main/binary-amd64/Release
 SHA1:
- 67d0eb2b4d6df5916a719d7df01fd541a842c0c8 615 main/binary-amd64/Packages
- 0830bb8fc03cb17d38a78ff13b53c82cd057d818 444 main/binary-amd64/Packages.gz
+ 41fff4a78bfede2bb5e40586edf873bbe165343b 688 main/binary-amd64/Packages
+ 81a2edf3ff5c79182d5ad974345af1c309e91ac4 485 main/binary-amd64/Packages.gz
  baaa2fcd6a58c9d86ada4de5ca0e37aaf5b56da0 115 main/binary-amd64/Release
 SHA256:
- 7e79efdd783f536819d4441c093604977da09236eb6af29b9acc8172cb0d80d8 615 main/binary-amd64/Packages
- 5d3d594dcb7604cdb1f1f5c6fcef0af4108490df9e0ca5cce09d747c0c674b0a 444 main/binary-amd64/Packages.gz
+ 1fa0b1f32537f5141c9cd75115f4e0c285e0ed93d902e2f0ff31017de78f32d8 688 main/binary-amd64/Packages
+ 944c7cc0af4803950f087fab3316607303542b62feb0726ec3a8d7316bc8629e 485 main/binary-amd64/Packages.gz
  5ac8cc8eea96a3c70caeed1ec0db36ad9bca6a75b65932cd9eb8bcccfbfb68f1 115 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEEwTVHPOneEurJC6ts+WucQw4/6vIFAmsm9n0ACgkQ+WucQw4/
-6vL8RQv/U2gCysG8g57f7g+jnwTFNKII9bkaZdq34ujOtBD5v5Lq+oUuyr9Ja9RU
-DwNYK+W6Y5Y4bNMVnGPCX65aI7l5w5wc++GFh9qOPwN22f/xTmWbuq2n6kFlDVvj
-RUn4AqcYA8tmt7F1uxCLwRJg/3qb16VbU1KIQkJ1X1TL9zoON/rQJikmkSruBTRL
-5E1XPYQPCdOg0EdGCQEk0OW799Hqc3EXFFICcXuOXo53Lx1vZGtCQoD7svFu6Xxe
-xQU4HFGRhAuc6c+TTgZzH1+cJ6XCy4Z4e1Qrr9J+PQJifuO2OtOjvcZURoJ05JFI
-WkW8ElZHg98DSo2mSwpZfETn1cVSuVcKnDFS7jmlgRUw/xLqFeO9mzpwNybpaU98
-fF3ESOjqGyl53N8/grT67FRREG1TRRHjLADnOMZOO4foa18JWuz1CXWf+9NEdqA6
-IJb9yx3v3wAng2yvL/SoD7LXCIda2mPtu62yJ98iC4+9HyW5oFHnSQ9UFJdIvyM8
-ekeh1oGh
-=jZOJ
+iQGzBAEBCgAdFiEEwTVHPOneEurJC6ts+WucQw4/6vIFAmsm+tcACgkQ+WucQw4/
+6vIMfAv/cdMAEOBBljg7zx4KifTPXbeYkmHByX+sBgYglMlPGgX2ZpdmUTA3ZqEe
+D1bY3oWYM8vlyuwpvSU2VO+jMiO17S42J+380/BFxiJOh8nlNVe9sE9KCBGGAkmB
+R4fcf/uHy5u/zAhv9afQymdvY9iUgO06FiDt3+O7PBzUgRn0TEOwAJfheh3DsQIY
+PkrebdnPj70Zh3dBuM1C7TztO20c5Kiph2Lph4zk4vBT7FAVjPKGjJqa2wVp+FkS
+BBs25CqNAK8y6UMBJKXywpC6Nv0uYX2HqXF13mmWF/JtGeB9dgtA7TfZRhZk/qfh
+w2VVmpyDokuPX6+bKJANf57RGbmSLZwTC0C+wqcsMSF75hGoBbjKXYkFjR1QzhZf
+u+KSsrsL6M9hDv5ijWMwKepiVr0alMxlfPfA2HTckc1O5roQXoiYVN5EYHnddStU
+kpSNAWLr+Gaf/zpZsiSFI9H6jxiBwQ9igcgGV98x6ifT6wlvIQsyh4EwkEvWOc1z
+zzOGZmgL
+=PlNT
 -----END PGP SIGNATURE-----
