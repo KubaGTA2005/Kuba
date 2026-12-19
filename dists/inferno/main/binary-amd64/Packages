@@ -1,15 +1,15 @@
 Package: phoenix-desktop
-Version: 0.6.0
+Version: 0.7.0
 Architecture: all
 Maintainer: Kuba
 Depends: python3, python3-pyqt6, python3-psutil, python3-gi, gir1.2-glib-2.0, openbox, wmctrl, thunar, x11-xserver-utils, xterm, pkexec, lxqt-policykit, papirus-icon-theme, feh
 Priority: optional
 Section: x11
-Filename: pool/main/p/phoenix-desktop/phoenix-desktop_0.6.0_all.deb
-Size: 8528
-SHA256: 84b93a7c767c3f84759a4666d8fc6ea35e8b3b3c871f16e33613afd20a0c1b0e
-SHA1: bb26e1e4fc3a8b943850baedca38293c6b4ce467
-MD5sum: 4be46bf3912dabbb3c303ccefcc39d78
+Filename: pool/main/p/phoenix-desktop/phoenix-desktop_0.7.0_all.deb
+Size: 9260
+SHA256: 4329877138dee22a711b9b61400de7462b9b080e4cfd28b09112be28e57262d7
+SHA1: 4f59a04b13578f1a6421039728eccf301b696d7e
+MD5sum: 93cfe24dbd69dac548b229b5b4860b23
 Description: PHOENIX Desktop Environment
  Custom desktop shell and system applications.
 
