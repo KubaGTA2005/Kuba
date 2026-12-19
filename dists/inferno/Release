@@ -1,0 +1,19 @@
+Origin: PHOENIX
+Label: PHOENIX Desktop
+Codename: inferno
+Date: Sat, 19 Dec 2026 21:08:26 UTC
+Architectures: amd64
+Components: main
+Description: PHOENIX Desktop Repository
+MD5Sum:
+ a8e3b61ca6120b09079ceba9effcfc95 613 main/binary-amd64/Packages
+ 756294a0ea40ebe2e3fec0f603b2d4da 441 main/binary-amd64/Packages.gz
+ 494dc77e2c530c1a1fb06141cbb15492 115 main/binary-amd64/Release
+SHA1:
+ 97ac5c0e2945f4b7357e512b855a1350d403974c 613 main/binary-amd64/Packages
+ 7a7a96b3288261d136e6a1d56feb04e121e0cb2e 441 main/binary-amd64/Packages.gz
+ baaa2fcd6a58c9d86ada4de5ca0e37aaf5b56da0 115 main/binary-amd64/Release
+SHA256:
+ 9c24ae2f1398971ccdb48d85ac619d3a3bcfc0c8f1bb027ef91f71c91a5213d6 613 main/binary-amd64/Packages
+ 401c47a03bfc7f79d2c7a8f28a86a05f744681b57cb59ac8e8c9e51f6ceeee9f 441 main/binary-amd64/Packages.gz
+ 5ac8cc8eea96a3c70caeed1ec0db36ad9bca6a75b65932cd9eb8bcccfbfb68f1 115 main/binary-amd64/Release
