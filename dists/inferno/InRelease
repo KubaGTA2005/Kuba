@@ -4,33 +4,33 @@ Hash: SHA512
 Origin: PHOENIX
 Label: PHOENIX Desktop
 Codename: inferno
-Date: Sat, 19 Dec 2026 21:22:48 UTC
+Date: Sat, 19 Dec 2026 21:26:20 UTC
 Architectures: amd64
 Components: main
 Description: PHOENIX Desktop Repository
 MD5Sum:
- 55c94afe962420ab48e4efcb7e2b12a4 613 main/binary-amd64/Packages
- 6a273c1e3aa4b1124b1347fcadf8e58e 442 main/binary-amd64/Packages.gz
+ d931878ebe7e9f68fc02c0fdc4a562d7 615 main/binary-amd64/Packages
+ 1ade4dae48754c57878c7b16d1f64fa1 444 main/binary-amd64/Packages.gz
  494dc77e2c530c1a1fb06141cbb15492 115 main/binary-amd64/Release
 SHA1:
- 308ae9b9e9dcac8b3feb3e4414fe481a2cd36edd 613 main/binary-amd64/Packages
- 4ce18d42383cf5dccf12e48f0781cfa0b4b44b2b 442 main/binary-amd64/Packages.gz
+ 67d0eb2b4d6df5916a719d7df01fd541a842c0c8 615 main/binary-amd64/Packages
+ 0830bb8fc03cb17d38a78ff13b53c82cd057d818 444 main/binary-amd64/Packages.gz
  baaa2fcd6a58c9d86ada4de5ca0e37aaf5b56da0 115 main/binary-amd64/Release
 SHA256:
- ad09ddc31489a3b1bffe1cbeb17ba42e27d33a551e3097b55b60f2af8bd14d65 613 main/binary-amd64/Packages
- 398926f25743f82da9609ffdb517698bbaf80990abe2bddf6ad95e94d4d55d8b 442 main/binary-amd64/Packages.gz
+ 7e79efdd783f536819d4441c093604977da09236eb6af29b9acc8172cb0d80d8 615 main/binary-amd64/Packages
+ 5d3d594dcb7604cdb1f1f5c6fcef0af4108490df9e0ca5cce09d747c0c674b0a 444 main/binary-amd64/Packages.gz
  5ac8cc8eea96a3c70caeed1ec0db36ad9bca6a75b65932cd9eb8bcccfbfb68f1 115 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEEwTVHPOneEurJC6ts+WucQw4/6vIFAmsm9akACgkQ+WucQw4/
-6vK9GAwAuGlvItvA2+zN5zLbnnGHb09SXI5NYNmM6smeGuWvpaMzaiO4wYLO7n04
-n25z8/SexB2PIeqrUTRI4Xa+1onQlzy4ttWcCT2Nq3COlGO3owsAnuaAmdTJsiWK
-/IPfHkVsAnkV7tI2dFuxd0Iwj4brEazevVy9bMJwP/1gxvBXcVJ3MNa51tI13rUd
-U6rGrBu2u/5yma1m4Ki7DDagGpJSBrXA9PeU+DwVWQ4c5OZES7GLGkYWETHpCgcM
-aprwvLhdAV4DkOmUbZwwLCNOC4InXPC4PPuBy0tgV3uUhDBigeb8wfyt8zZoEWem
-pkhupfFcEeSfoc2qRi2vQQFUWT0tsBVio/z72LPg+yMWZ6v82LQmseOokN7issHI
-5azp6AN0bgYpM3GMq91hStTzacjUKdtRE2wT5Ck08WwKm/v8utqfx5N37PCmRJTP
-z1kA3up0JvtmmFFwQNZbxgHkm5E3WWE3ssJCM7b37gQWgNbQJOcYLiptht3Q9pQD
-Fl0wUnjj
-=V38r
+iQGzBAEBCgAdFiEEwTVHPOneEurJC6ts+WucQw4/6vIFAmsm9n0ACgkQ+WucQw4/
+6vL8RQv/U2gCysG8g57f7g+jnwTFNKII9bkaZdq34ujOtBD5v5Lq+oUuyr9Ja9RU
+DwNYK+W6Y5Y4bNMVnGPCX65aI7l5w5wc++GFh9qOPwN22f/xTmWbuq2n6kFlDVvj
+RUn4AqcYA8tmt7F1uxCLwRJg/3qb16VbU1KIQkJ1X1TL9zoON/rQJikmkSruBTRL
+5E1XPYQPCdOg0EdGCQEk0OW799Hqc3EXFFICcXuOXo53Lx1vZGtCQoD7svFu6Xxe
+xQU4HFGRhAuc6c+TTgZzH1+cJ6XCy4Z4e1Qrr9J+PQJifuO2OtOjvcZURoJ05JFI
+WkW8ElZHg98DSo2mSwpZfETn1cVSuVcKnDFS7jmlgRUw/xLqFeO9mzpwNybpaU98
+fF3ESOjqGyl53N8/grT67FRREG1TRRHjLADnOMZOO4foa18JWuz1CXWf+9NEdqA6
+IJb9yx3v3wAng2yvL/SoD7LXCIda2mPtu62yJ98iC4+9HyW5oFHnSQ9UFJdIvyM8
+ekeh1oGh
+=jZOJ
 -----END PGP SIGNATURE-----
